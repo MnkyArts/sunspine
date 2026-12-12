@@ -3,7 +3,7 @@ summary = "Race four lines across a kilometre-wide Himalayan face at dusk. Find 
 categories = ["competitive", "fun"]
 
 [gallery]
-icon = "media/icon.png"
+icon = "media/sunspine.png"
 images = [
   { file = "media/air.png", caption = "Above the valley at dusk" },
   { file = "media/summit.png", caption = "One start for all four lines" },

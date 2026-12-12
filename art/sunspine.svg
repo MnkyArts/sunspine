@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Sunspine</title>
+  <rect width="1024" height="1024" fill="#e53b27"/>
+  <!-- Custom display lettering, outlined so it renders without fonts. -->
+  <g id="title" fill="#fff1ce" fill-rule="evenodd" transform="matrix(1.63864 0 0 1.94 54 54)">
+    <path transform="translate(0)" d="M0 68H24Q24 82 35 82Q44 82 44 74Q44 67 34 63L20 57Q1 49 1 29Q1 -1 34 -1Q67 -1 67 31H43Q43 18 34 18Q25 18 25 26Q25 32 35 36L49 42Q68 51 68 71Q68 101 34 101Q0 101 0 68Z"/>
+    <path transform="translate(75)" d="M0 0H26V68Q26 80 36 80T46 68V0H72V65Q72 101 36 101T0 65Z"/>
+    <path transform="translate(154)" d="M0 0H24L51 53V0H74V100H51L23 45V100H0Z"/>
+    <path transform="translate(235)" d="M0 68H24Q24 82 35 82Q44 82 44 74Q44 67 34 63L20 57Q1 49 1 29Q1 -1 34 -1Q67 -1 67 31H43Q43 18 34 18Q25 18 25 26Q25 32 35 36L49 42Q68 51 68 71Q68 101 34 101Q0 101 0 68Z"/>
+    <path transform="translate(310)" d="M0 0H35Q68 0 68 30V38Q68 68 35 68H25V100H0ZM25 20V48H33Q43 48 43 38V30Q43 20 33 20Z"/>
+    <path transform="translate(385)" d="M0 0H26V100H0Z"/>
+    <path transform="translate(418)" d="M0 0H24L51 53V0H74V100H51L23 45V100H0Z"/>
+    <path transform="translate(499)" d="M0 0H60V21H24V39H55V59H24V79H60V100H0Z"/>
+  </g>
+  <defs>
+    <pattern id="screen" patternUnits="userSpaceOnUse" width="12" height="12">
+      <path d="M0 0H4V4H0ZM6 6H10V10H6Z" fill="#291b46"/>
+    </pattern>
+  </defs>
+  <circle cx="673" cy="511" r="209" fill="#ffb331"/>
+  <path fill="#fff1ce" d="M706 389L1024 362V375ZM806 406L1000 393 917 406ZM0 322L354 354 0 339Z"/>
+  <path fill="#ac2b45" d="M0 423L152 475 254 415 318 489 375 458 530 522 659 550 840 488 905 535 1024 431V808H0Z"/>
+  <!-- Glaciated ridgeline and the four converging bowls. -->
+  <path fill="#291b46" d="M0 497L206 503 296 576 424 507 480 522 554 458 586 468 638 397 679 452 704 446 762 506 797 501 884 568 960 544 1024 561V1024H0Z"/>
+  <path fill="#fff1ce" d="M257 602L424 507 480 522 554 458 586 468 638 397 597 512 606 505 554 586 562 530 504 634 511 584 426 672 485 563 452 582 473 539 431 525 401 560 398 542Z"/>
+  <path fill="#ffb331" d="M638 397L679 452 704 446 762 506 797 501 883 567 800 526 774 541 741 517 767 559 700 491 722 534 669 473 658 485Z"/>
+  <path fill="#ae4a67" d="M622 525L637 465 650 554 636 544 620 585 584 627 600 597 549 639ZM666 512L731 578 708 572 757 650 684 592 659 633 677 570Z"/>
+  <path fill="#fff1ce" d="M0 705L254 573 381 674 512 661 572 631 627 637 724 620 853 578 881 593 1024 524V1024H0Z"/>
+  <path fill="#ae4a67" d="M1024 524L954 597 917 602 939 572 807 637 860 592 726 647 630 673 683 649 721 620 853 578 881 593ZM0 715L306 583 487 719 390 692 496 756 271 688Z"/>
+  <path fill="#291b46" d="M1024 593L940 635 938 615 766 699 758 690 632 752 778 708 721 763 828 713 796 747 1024 704Z"/>
+  <path fill="#ae4a67" d="M1024 738L751 780 609 848 812 797 729 843 1024 810ZM467 795L564 819 477 776 591 792 617 778 471 753 358 716Z"/>
+  <!-- A tapering, stepped stone tower on the near spur. -->
+  <path fill="#291b46" d="M0 556L91 616 222 594 367 726 438 757 441 785 530 854 604 886 728 1024H0Z"/>
+  <path fill="#ffb331" d="M0 563L76 606 131 596 101 643 37 663 65 640 0 601Z"/>
+  <g id="tower">
+    <path fill="#291b46" d="M109 771L143 417 266 383 342 427 378 798Z"/>
+    <path fill="#ffb331" d="M266 383L342 427 378 790 265 719Z"/>
+    <path fill="#e53b27" d="M268 455L345 489 348 513 266 480ZM268 582L300 592 302 607 267 597ZM324 635L364 644 365 661 325 650ZM268 660L313 672 315 691 267 678Z"/>
+    <path fill="#291b46" d="M119 401L266 361 366 417 363 459 266 416 124 453ZM102 397L266 347 382 410 370 425 265 372 112 414Z"/>
+    <path fill="#fff1ce" d="M100 398L103 381 266 333 383 397 384 414 266 353Z"/>
+    <path fill="#ffb331" d="M265 375L366 426 365 441 266 394Z"/>
+    <path fill="#291b46" d="M286 497L302 503 304 556 286 551ZM321 509L334 514 338 565 323 561ZM281 621L300 627 301 657 282 651Z"/>
+    <path fill="#ae4a67" d="M148 466L251 440V461L146 487ZM174 518L188 514 186 561 171 564ZM222 507L236 504 235 551 220 554ZM141 611L195 604 194 616 139 624ZM199 647L255 643 254 655 198 661ZM150 676L186 673 185 686 148 689Z"/>
+    <path fill="#291b46" d="M154 402L156 291H163L165 402ZM250 358V281H257L259 358ZM322 394L319 301H325L331 394Z"/>
+    <path fill="#fff1ce" d="M157 297L97 288 57 306 105 299 157 318ZM252 286L191 275 208 286 187 294 252 300ZM321 303L272 289 292 303 274 306 322 317Z"/>
+    <path fill="url(#screen)" d="M267 702L304 680 374 712 378 790Z"/>
+  </g>
+  <path fill="#291b46" d="M0 792L135 670 194 688 253 662 328 717 368 710 447 768 480 831 540 864 605 925 772 1024H0Z"/>
+  <path fill="#e53b27" d="M206 698L253 662 328 717 368 710 447 768 473 816 422 781 353 750 367 779 263 694Z"/>
+  <path fill="#fff1ce" d="M0 809L63 753 44 780 112 755 26 820Z"/>
+  <path fill="#291b46" d="M612 1024L909 840 1024 819V1024Z"/>
+  <!-- Individual cloth silhouettes hung from the same sagging line. -->
+  <g transform="translate(0 10)" stroke="#291b46" stroke-width="3" stroke-linejoin="round">
+    <path d="M-25 662Q553 968 1060 576" fill="none" stroke="#291b46" stroke-width="9"/>
+    <path fill="#ffb331" transform="translate(2.7 676.3) rotate(24.6)" d="M0 0H96L83 60 84 104 61 98 56 87 54 100 -18 93 -6 44Z"/>
+    <path fill="#fff1ce" transform="translate(105.9 722.7) rotate(19.4)" d="M0 0H91L78 70 79 120 56 114 51 103 49 116 -18 109 -6 44Z"/>
+    <path fill="#ee482b" transform="translate(207.9 757.8) rotate(13.7)" d="M0 0H88L75 47 76 81 53 75 48 64 46 77 -18 70 -6 44Z"/>
+    <path fill="#268c83" transform="translate(308.7 781.6) rotate(7.6)" d="M0 0H85L72 70 73 120 50 114 45 103 43 116 -18 109 -6 44Z"/>
+    <path fill="#5255a3" transform="translate(408.4 794.1) rotate(1.2)" d="M0 0H83L70 61 71 105 48 99 43 88 41 101 -18 94 -6 44Z"/>
+    <path fill="#ffb331" transform="translate(507.0 795.3) rotate(-5.4)" d="M0 0H83L70 51 71 87 48 81 43 70 41 83 -18 76 -6 44Z"/>
+    <path fill="#fff1ce" transform="translate(604.4 785.1) rotate(-12.0)" d="M0 0H83L70 74 71 127 48 121 43 110 41 123 -18 116 -6 44Z"/>
+    <path fill="#ee482b" transform="translate(700.7 763.7) rotate(-18.5)" d="M0 0H85L72 51 73 88 50 82 45 71 43 84 -18 77 -6 44Z"/>
+    <path fill="#268c83" transform="translate(795.8 731.0) rotate(-24.7)" d="M0 0H87L74 60 75 103 52 97 47 86 45 99 -18 92 -6 44Z"/>
+    <path fill="#5255a3" transform="translate(889.7 686.9) rotate(-30.4)" d="M0 0H91L78 70 79 121 56 115 51 104 49 117 -18 110 -6 44Z"/>
+    <path fill="#ffb331" transform="translate(982.5 631.6) rotate(-35.6)" d="M0 0H95L82 47 83 81 60 75 55 64 53 77 -18 70 -6 44Z"/>
+  </g>
+</svg>

@@ -1,4 +1,4 @@
-<img src="media/icon.png" width="148" align="right" alt="Sunspine">
+<img src="media/sunspine.png" width="148" align="right" alt="Sunspine: the watchtower">
 
 # Sunspine
 
