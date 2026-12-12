@@ -1,8 +1,10 @@
-<img src="media/sunspine.png" width="148" align="right" alt="Sunspine: the watchtower">
-
 # Sunspine
 
-**Expert · Race & Freeride · 6,356 m vertical · 10 start slots**
+[![Prayer flags and a Himalayan watchtower at dusk](media/sunspine-cover.png)](media/sunspine.png)
+
+**Expert · Race & Freeride · 7.4 km per line · 6,356 m vertical · 10 start slots**
+
+[Download sunspine-1.1.1.zip](https://github.com/MnkyArts/sunspine/releases/download/v1.1.1/sunspine-1.1.1.zip) · [Install](#install) · [Choose a line](#choose-a-line) · [Route map](media/routes.png)
 
 Pick a line at the summit or switch valleys halfway down. Sunspine is a single Himalayan drop at dusk, with four routes stretching roughly 7.4 km each. The mountain opens up to a kilometre across, but the ridges only let you through at eight passes. All four lines meet at the same finish between the towers.
 
