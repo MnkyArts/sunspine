@@ -4,15 +4,21 @@
 
 **Expert · Race & Freeride · 7.4 km per line · 6,356 m vertical · 10 start slots**
 
-[Download sunspine-1.1.1.zip](https://github.com/MnkyArts/sunspine/releases/download/v1.1.1/sunspine-1.1.1.zip) · [Install](#install) · [Choose a line](#choose-a-line) · [Route map](media/routes.png)
+[Download sunspine-1.2.1.zip](https://github.com/MnkyArts/sunspine/releases/download/v1.2.1/sunspine-1.2.1.zip) · [Install](#install) · [Choose a line](#choose-a-line) · [Route map](media/routes.png)
 
 Pick a line at the summit or switch valleys halfway down. Sunspine is a single Himalayan drop at dusk, with four routes stretching roughly 7.4 km each. The mountain opens up to a kilometre across, but the ridges only let you through at eight passes. All four lines meet at the same finish between the towers.
 
 ![Sunspine at dusk](media/air.png)
 
+## Soundtrack
+
+**Chasing Daylight** plays once on your first Sunspine run each game session, in Race or Freeride. When the song ends, the game's usual audio returns. The track is bundled as 48 kHz stereo Ogg Vorbis.
+
+Version 1.2.1 requires Project Avalanche API 2. Allow client scripts for the opener. To skip it, turn off **Play map theme on first ride each session** under **Options → Mods → Sunspine**.
+
 ## Install
 
-1. Download **[sunspine-1.1.1.zip](https://github.com/MnkyArts/sunspine/releases/download/v1.1.1/sunspine-1.1.1.zip)**. Leave it zipped.
+1. Download **[sunspine-1.2.1.zip](https://github.com/MnkyArts/sunspine/releases/download/v1.2.1/sunspine-1.2.1.zip)**. Leave it zipped.
 2. In Project Avalanche, open **Content → Mods → Install .zip…** and enable Sunspine.
 3. Choose **Maps → Sunspine → Race** or **Freeride**. No other map mods are required.
 

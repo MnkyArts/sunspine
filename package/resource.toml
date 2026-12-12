@@ -2,10 +2,20 @@
 name = "sunspine"
 title = "Sunspine"
 authors = ["MnkyArts"]
-version = "1.1.1"
+version = "1.2.1"
 description = "Four descents on one Himalayan face. Find the passes, clear the gullies and race the dusk to the valley."
-api = 1
+api = 2
 type = "map"
 
 [add]
 "map/sunspine" = "map.toml"
+"music/theme" = "music.toml"
+
+[scripts]
+client = ["client/opener.luau"]
+
+[settings]
+play_opener = true
+
+[settings.ui]
+play_opener = { kind = "toggle", label = "Play map theme on first ride each session" }
