@@ -1,21 +1,42 @@
+<img src="media/icon.png" width="148" align="right" alt="Sunspine">
+
 # Sunspine
 
-Say here what your mod does, in a few sentences, for players. This file is your mod's page on
-[projavalanche.com/mods](https://projavalanche.com/mods/): a page with about 100 words or a gallery picture also
-appears in search engines.
+**Expert · Race & Freeride · 6,356 m vertical · 10 start slots**
 
-Right now it holds the template's example: Elise's first board painted with neon green stripes.
+Pick a line at the summit or switch valleys halfway down. Sunspine is a single Himalayan drop at dusk, with four routes stretching roughly 7.4 km each. The mountain opens up to a kilometre across, but the ridges only let you through at eight passes. All four lines meet at the same finish between the towers.
+
+![Sunspine at dusk](media/air.png)
 
 ## Install
 
-1. Download `sunspine-<version>.zip` from the [latest release](https://github.com/MnkyArts/sunspine/releases/latest).
-2. In the Project Avalanche launcher, open **CONTENT**, then **Mods**, and choose **Install .zip…**.
-3. Start the game. The mod is switched on and loads at the start.
+1. Download **[sunspine-1.1.1.zip](https://github.com/MnkyArts/sunspine/releases/download/v1.1.1/sunspine-1.1.1.zip)**. Leave it zipped.
+2. In Project Avalanche, open **Content → Mods → Install .zip…** and enable Sunspine.
+3. Choose **Maps → Sunspine → Race** or **Freeride**. No other map mods are required.
 
-## What it changes
+## Choose a line
 
-- Replaces the texture of Elise's first board.
+From left to right as you ride downhill:
 
-## Licence
+| Line | Gaps | What to expect |
+| --- | ---: | --- |
+| 4 · Jade Forest | 5 | Thread the firs and launch from the outer shoulder. |
+| 3 · Sun Bowl | 5 | Hold a direct line or cut through a pass on either side. |
+| 2 · Watchtowers | 4 | Look for the stone towers and angled lips between the spurs. |
+| 1 · Blue Chasm | 5 | Set up for broad sweeps above long, broken edges. |
 
-MIT, see [LICENSE](LICENSE). Questions and bugs: [open an issue](https://github.com/MnkyArts/sunspine/issues).
+**Sideways arrows** show the next valley’s number. Aim between the gold-tipped poles to change lines. **Double up-arrows** mark a jump, not a transfer. Look across the gap for the matching landing poles. Steer around red X signs.
+
+For a full traverse, start on **1**. Take the first opening toward **2**, the upper saddle toward **3**, then the middle pass to **4**. All 47 checkpoints span the mountain, so you can stay on your current line if you miss a turn.
+
+![Sunspine route guide looking downhill](media/routes.png)
+
+## Wingsuits and obstacles
+
+The timing gates extend above the summit to catch high glides across bends. Fly over the finish arch or ride through it. Watch your clearance around the trees, rock shelves, ice, towers and rigid signs.
+
+## Gallery
+
+[Summit](media/summit.png) · [Open bowl](media/bowl.png) · [Transfer](media/pass.png) · [Takeoff](media/lip.png) · [Ravine](media/gully.png)
+
+The screenshots show the original course. This release adds broken ravine banks, rock and ice shelves, and more obstacles along all four lines.

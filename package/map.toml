@@ -1,0 +1,7 @@
+[map]
+title = "Sunspine"
+scene = "maps/sunspine.glb"
+modes = ["race", "freeride"]
+lighting = "ssx:lighting/dusk_orange_lighting"
+postfx = "ssx:postfx/dusk_orange_postfx"
+intro = "spawn"

@@ -1,20 +1,15 @@
-# The listing on projavalanche.com/mods: what the browser shows that the package cannot say.
-# Title, authors, type, version and what the mod contains come from package/resource.toml.
-# Rules: https://projavalanche.com/mods/publish/
-
 format = 1
-summary = "Say in one line what your mod does. Elise's board in neon stripes is the template's example."
-categories = ["cosmetic"]
+summary = "Race four lines across a kilometre-wide Himalayan face at dusk. Find eight passes and clear 19 ravines."
+categories = ["competitive", "fun"]
 
 [gallery]
 icon = "media/icon.png"
-images = []
-# images = [
-#   { file = "media/mount-eddie.jpg", caption = "On Mount Eddie at dusk" },
-# ]
-
-[links]
-# issues = "https://github.com/you/your-mod/issues"   # default: this repository's issues
-# discord = "https://discord.gg/your-invite"
-# donate = "https://ko-fi.com/you"
-# wiki = "https://github.com/you/your-mod/wiki"
+images = [
+  { file = "media/air.png", caption = "Above the valley at dusk" },
+  { file = "media/summit.png", caption = "One start for all four lines" },
+  { file = "media/bowl.png", caption = "Into the open bowl" },
+  { file = "media/pass.png", caption = "A transfer sign points to the next valley" },
+  { file = "media/lip.png", caption = "Setting up for a jump" },
+  { file = "media/gully.png", caption = "The first ravine" },
+  { file = "media/routes.png", caption = "Route guide: four lines and eight passes" },
+]
