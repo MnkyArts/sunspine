@@ -31,7 +31,11 @@ From left to right as you ride downhill:
 
 For a full traverse, start on **1**. Take the first opening toward **2**, the upper saddle toward **3**, then the middle pass to **4**. All 47 checkpoints span the mountain, so you can stay on your current line if you miss a turn.
 
-![Sunspine route guide looking downhill](media/routes.png)
+### Four-line guide
+
+[![Downhill from left to right: 4 Jade Forest, 3 Sun Bowl, 2 Watchtowers and 1 Blue Chasm](media/routes.png)](media/routes.png)
+
+[Open the full-size guide](media/routes.png) · [Scalable version](art/routes.svg)
 
 ## Wingsuits and obstacles
 

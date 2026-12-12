@@ -11,5 +11,5 @@ images = [
   { file = "media/pass.png", caption = "A transfer sign points to the next valley" },
   { file = "media/lip.png", caption = "Setting up for a jump" },
   { file = "media/gully.png", caption = "The first ravine" },
-  { file = "media/routes.png", caption = "Route guide: four lines and eight passes" },
+  { file = "media/routes.png", caption = "Downhill guide: four lines, eight passes and 19 gap jumps" },
 ]
