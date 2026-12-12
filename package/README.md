@@ -1,6 +1,6 @@
-# Sunspine 1.2.1 · Expert
+# Sunspine 1.2.2 · Expert
 
-**1.2.1 · Map music.** The theme now uses a smaller stereo Ogg Vorbis file. “Chasing Daylight” opens your first Race or Freeride on Sunspine each game session. The usual game audio returns when the song ends. Requires API 2 and client scripts. To skip the opener, turn off **Play map theme on first ride each session** in this map’s mod settings.
+**1.2.2 · Map music.** The theme now uses a smaller stereo Ogg Vorbis file. “Chasing Daylight” by MnkyArts opens your first Race or Freeride on Sunspine each game session. The usual game audio returns when the song ends. Requires API 2 and client scripts. To skip the opener, turn off **Play map theme on first ride each session** in this map’s mod settings.
 
 One summit, four lines, one finish. Drop into the western Himalayas at dusk. The face opens to just over a kilometre across, but the ridges only let you change valleys at the passes.
 

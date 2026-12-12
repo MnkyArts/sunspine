@@ -2,7 +2,7 @@
 name = "sunspine"
 title = "Sunspine"
 authors = ["MnkyArts"]
-version = "1.2.1"
+version = "1.2.2"
 description = "Four descents on one Himalayan face. Find the passes, clear the gullies and race the dusk to the valley."
 api = 2
 type = "map"
