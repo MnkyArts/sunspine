@@ -1,4 +1,4 @@
-# Sunspine 1.2.2 · Expert
+# Sunspine 1.3.0 · Expert
 
 **1.2.2 · Map music.** The theme now uses a smaller stereo Ogg Vorbis file. “Chasing Daylight” by MnkyArts opens your first Race or Freeride on Sunspine each game session. The usual game audio returns when the song ends. Requires API 2 and client scripts. To skip the opener, turn off **Play map theme on first ride each session** in this map’s mod settings.
 
@@ -20,3 +20,9 @@ A **sideways arrow and a number** point to the neighbouring line. Turn early, ai
 The takeoffs now lead over winding ravines with eroded shelves and exposed ice. Use the up-arrows to line up before the lip. The rock and snow islands sit closer to the racing lines, so look for a clear exit before committing to a side hit.
 
 **1.1.1 · Wingsuits and collisions.** The timing gates now cover straight glides across bends and extend above the summit. Fly over the finish arch or ride through it. Added solid collision shapes for tree trunks, boulders, ice, towers and rigid signs.
+
+## 1.3.0 · Performance edition
+
+Static collision is grouped by area. Install instead of the previous version, not alongside it. Match versions for multiplayer.
+
+Course signs use three levels of detail. Distant snow uses fewer triangles. Distant trees are drawn in groups; nearby trees keep their original models. The opening song and game modes are unchanged.

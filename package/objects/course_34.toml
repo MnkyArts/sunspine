@@ -1,0 +1,3 @@
+model = "sunspine:model/course_34"
+lod_thresholds = [0.0923694, 0.0412609, 0.0]
+collision = "none"
